@@ -10,4 +10,3 @@ mongoose.connect(process.env.mongourl, {
 .catch(err => console.error('❌ MongoDB connection error:', err));
 
 // No export needed - connection is established when file is required
-console.log(process.env.mongourl);

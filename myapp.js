@@ -1,6 +1,6 @@
 const express = require('express');
 const app = express();
-const port = 3000;
+
 require('./datab/mongoose'); 
 // Middleware
 app.use(express.json());
@@ -14,6 +14,11 @@ app.use('/api/auth', authRoutes);
 app.use('/api/v1/tasks', taskRoutes);
 app.use('/api/profile', profileRoutes);
 
-app.listen(port, () => {
-  console.log(`Server running on http://localhost:${port}`);
-});
+module.exports = app;
+
+if (require.main === module) {
+  const port = process.env.PORT || 3000;
+  app.listen(port, () => {
+    console.log(`Server running on http://localhost:${port}`);
+  });
+}
