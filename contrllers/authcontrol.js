@@ -15,15 +15,11 @@ exports.registerUser = async (req, res, next) => {
       return res.status(400).json({ message: 'User already exists' });
     }
 
-    // Hash password
-   const salt = bcrypt.genSaltSync(10);
-const hashedPassword = bcrypt.hashSync(password, salt);
-
-    // Create new user
+    // Create new user (password hashing is handled by the User model pre-save hook)
     user = new User({
       username,
       email,
-      password: hashedPassword,
+      password,
     });
 
     await user.save();
