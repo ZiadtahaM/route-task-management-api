@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>route-task-management-api</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>route-task-management-api</h1>
+<p class="desc">Task management REST API built with Node.js, Express, MongoDB, and Joi validatio</p>
+
+<article><h1>Task Management API</h1>
+<p>This is a Node.js Express API for managing tasks, including user authentication and profile management.</p>
+<h2>Features</h2>
+<ul>
+<li>User Authentication (Registration, Login)</li>
+<li>Task Management (Create, Read, Update, Delete tasks)</li>
+<li>User Profile Management</li>
+</ul>
+<h2>Technologies Used</h2>
+<ul>
+<li>Node.js</li>
+<li>Express.js</li>
+<li>Mongoose (for MongoDB interaction)</li>
+<li>bcrypt (for password hashing)</li>
+<li>jsonwebtoken (for JWT authentication)</li>
+<li>dotenv (for environment variables)</li>
+</ul>
+<h2>Setup and Installation</h2>
+<ol>
+<li><strong>Clone the repository:</strong>
+<div class="highlight highlight-source-shell"><pre class="notranslate">git clone <span class="pl-k">&lt;</span>repository-url<span class="pl-k">&gt;</span>
+<span class="pl-c1">cd</span> task-management-api</pre></div>
+</li>
+<li><strong>Install dependencies:</strong>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm install</pre></div>
+</li>
+<li><strong>Environment Variables:</strong><br>
+Create a <code class="notranslate">.env</code> file in the root directory and add the following:
+<pre class="notranslate"><code class="notranslate">PORT=5000
+MONGO_URI=&lt;Your MongoDB Connection String&gt;
+JWT_SECRET=&lt;Your JWT Secret Key&gt;
+</code></pre>
+Replace <code class="notranslate">&lt;Your MongoDB Connection String&gt;</code> with your MongoDB URI and <code class="notranslate">&lt;Your JWT Secret Key&gt;</code> with a strong, random string.</li>
+</ol>
+<h2>Running the Application</h2>
+<ul>
+<li><strong>Development Mode (with Nodemon for auto-restarts):</strong>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm run dev</pre></div>
+</li>
+<li><strong>Production Mode:</strong>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm start</pre></div>
+</li>
+</ul>
+<p>The API will run on the port specified in your <code class="notranslate">.env</code> file (default: 5000).</p>
+<h2>API Endpoints (Examples)</h2>
+<p><em>(Note: Specific endpoints and request/response bodies would be detailed here after a full API review.)</em></p>
+<ul>
+<li><code class="notranslate">POST /api/auth/register</code> - Register a new user</li>
+<li><code class="notranslate">POST /api/auth/login</code> - Log in a user</li>
+<li><code class="notranslate">GET /api/profile</code> - Get user profile (requires authentication)</li>
+<li><code class="notranslate">POST /api/tasks</code> - Create a new task (requires authentication)</li>
+<li><code class="notranslate">GET /api/tasks</code> - Get all tasks for the authenticated user</li>
+</ul>
+<h2>Testing</h2>
+<p>Currently, there are no dedicated test scripts. It is highly recommended to add unit and integration tests for all API endpoints to ensure functionality and stability.</p>
+<h2>Contributing</h2>
+<p>Contributions are welcome! Please open an issue or submit a pull request.</p>
+<h2>License</h2>
+<p>This project is licensed under the ISC License.</p></article>
+<footer><a href="https://github.com/ZiadtahaM/route-task-management-api">View on GitHub</a></footer>
+</main></body></html>
