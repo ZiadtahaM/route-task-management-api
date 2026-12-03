@@ -1,5 +1,11 @@
 # Task Management API
 
+## Live Demo
+
+https://route-task-management-api-ytsd.vercel.app
+
+This is an API with no front end. Try POST /api/auth/register and POST /api/auth/login. It runs on a demo-only database; data may be reset at any time.
+
 This is a Node.js Express API for managing tasks, including user authentication and profile management.
 
 ## Features
